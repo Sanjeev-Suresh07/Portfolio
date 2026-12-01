@@ -31,7 +31,7 @@ Home, About, Skills, Projects, Journey, Certificates and achievements, Content c
 Open the folder in VS Code and run `index.html` with the Live Server extension.
 
 ## Live link
-https://sanjeev-suresh07.github.io/Fullstack-intern/personal-portfolio-landing-page/
+https://sanjeev-suresh07.github.io/Portfolio/
 
 ## Design decision
 The portfolio is styled like a game: sections are named after game ideas (character profile, inventory, level select, quest log), while the menu keeps plain words so visitors can find things quickly.
